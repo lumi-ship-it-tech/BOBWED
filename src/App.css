@@ -1,0 +1,60 @@
+.app-shell {
+  min-height: 100svh;
+  color: #28211f;
+  background:
+    radial-gradient(circle at top left, rgba(248, 180, 186, 0.28), transparent 32rem),
+    linear-gradient(135deg, #fff8f3 0%, #f8efe8 48%, #eef5f2 100%);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 20px;
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 0 0 48px;
+}
+
+.primary-button,
+.ghost-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-button {
+  color: #fff;
+  background: #7b3f36;
+  box-shadow: 0 14px 30px rgba(123, 63, 54, 0.24);
+}
+
+.ghost-button {
+  color: #3a3130;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(98, 79, 73, 0.18);
+}
+
+.section-label,
+.eyebrow {
+  margin: 0;
+  color: #7b3f36;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    width: min(100% - 24px, 640px);
+  }
+}
